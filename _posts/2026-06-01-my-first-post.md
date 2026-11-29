@@ -1,28 +1,11 @@
 ---
-title: 'Resume and Social profile based Personality Score System Evaluation'
+title: 'Resume and Social Profile Based Personality Score System Evaluation'
 date: 2026-06-01
 permalink: /posts/2026/06/my-first-post/
+excerpt: 'Reading notes on Rhea et al. (2022), an external stability audit framework testing the validity of personality-scoring systems in AI hiring.'
 tags:
   - paper-reading
 ---
-
-<!--
-========================================================================
-使用说明(写之前先看一遍,写完删掉这段注释):
-
-1. 文件名:_posts/YYYY-MM-DD-英文-slug.md(改文件名时记得同步改上面的 date 和 permalink)
-2. title:博客页和文章页显示的标题,中英文都行
-3. permalink:文章的 URL,推荐 /posts/年/月/英文-slug/
-4. tags:数组,用来归类。例:[paper-reading, model-editing, interpretability]
-5. 正文用 Markdown,支持代码块、引用、公式($...$)、图片
-6. 写完保存,然后:
-       cd ~/caixuehe.github.io
-       git add _posts/
-       git commit -m "post: <一句话描述>"
-       git push
-   GitHub Pages 1–2 分钟后自动更新
-========================================================================
--->
 
 ## 论文背景
 

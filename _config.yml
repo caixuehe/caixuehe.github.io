@@ -11,6 +11,7 @@ description              : &description "MSc Student & Research Assistant. Worki
 url                      : https://caixuehe.github.io
 baseurl                  : ""
 repository               : "caixuehe/caixuehe.github.io"
+words_per_minute         : 200
 google_scholar_stats_use_cdn : false
 
 # Site Author

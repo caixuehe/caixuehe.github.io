@@ -1,4 +1,12 @@
-## Deception in LLMs
+---
+title: 'Deception in LLMs: Reading Notes on WOLF'
+date: 2026-06-05
+permalink: /posts/2026/06/deception-in-llm/
+excerpt: 'Reading notes and critique on WOLF, a multi-agent Werewolf benchmark evaluating deception production and detection in LLMs.'
+tags:
+  - paper-reading
+  - multi-agent
+---
 
 In multi-agent interactive game systems, the abilities of large language models (LLMs) both to deceive and to detect deception are crucial during interactive reasoning. Reliably evaluating these capabilities is therefore essential for understanding how LLMs behave in adversarial multi-agent settings. However, prior work has largely treated deception evaluation as static classification, thereby ignoring the interactive, adversarial, and longitudinal nature of real deceptive dynamics.
 
